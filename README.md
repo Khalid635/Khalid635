@@ -16,6 +16,6 @@
 
 - **LinkedIn:** https://www.linkedin.com/in/khalid-bin-masud-817a913b9/
 - **GitHub:** https://github.com/Khalid635
-- **Portfolio:** https://khalidbinmasud-portfolio.netlify.app/
+- **Portfolio:** https://khalid-portfolio-lac.vercel.app
 - **Codeforces:** https://codeforces.com/profile/Khalid_Bin_Masud
 - **Email:** khalidmasud22@gmail.com
